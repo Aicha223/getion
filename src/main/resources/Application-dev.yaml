@@ -1,0 +1,10 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+isep:
+  dbe:
+    nbreApprenant: 34
+  taux:
+    fille: 0.65
+    etranger: 0.05
